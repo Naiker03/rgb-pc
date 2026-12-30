@@ -8,6 +8,7 @@ All your PC lights in one window: fans, pump, strips, memory, headset, graphics 
 - 8 effects, any colour, saved scenes, and a drawing of your hardware you can lay out like your own case.
 - English, French, Turkish, Dutch, German and Spanish.
 - RGB PC tells you when a new version is available. You install it with one click, and the file is checked with SHA-256 first.
+- RGB PC scans your PC and lists what it can control and what it cannot yet. The list stays on your PC.
 - When you quit, every device gets its previous lighting back.
 
 ## Compatible hardware
